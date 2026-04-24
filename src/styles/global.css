@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&family=Work+Sans:wght@400;500;600&display=swap');
+
+:root {
+  --ink: #0F0A07;
+  --copper: #B87333;
+  --copper-bright: #D08E4A;
+  --ivory: #F5EDE0;
+  --ivory-dim: #BFB4A3;
+}
+
+html, body {
+  background: var(--ink);
+  color: var(--ivory);
+  font-family: 'Work Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: 'Fraunces', serif;
+  font-optical-sizing: auto;
+}
+
+.font-sans {
+  font-family: 'Work Sans', sans-serif;
+}
+
+.text-copper { color: var(--copper); }
+.text-copper-bright { color: var(--copper-bright); }
+.text-ivory { color: var(--ivory); }
+.text-ivory-dim { color: var(--ivory-dim); }
+.bg-ink { background-color: var(--ink); }
+.border-copper { border-color: var(--copper); }
+
+::selection {
+  background: var(--copper);
+  color: var(--ink);
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.rise {
+  opacity: 0;
+  animation: rise 900ms cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.rise-1 { animation-delay: 100ms; }
+.rise-2 { animation-delay: 350ms; }
+.rise-3 { animation-delay: 750ms; }
+.rise-4 { animation-delay: 950ms; }
+.rise-5 { animation-delay: 1050ms; }
+.rise-6 { animation-delay: 1150ms; }
+.rise-7 { animation-delay: 1250ms; }
+.rise-8 { animation-delay: 1350ms; }
+.rise-9 { animation-delay: 1550ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  .rise {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}
